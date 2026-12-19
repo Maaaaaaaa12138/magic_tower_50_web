@@ -4,6 +4,8 @@
 
 运行期不依赖框架、构建工具、后端、账号或外网请求。项目代码是原生 HTML / CSS / ES Modules，棋盘由 Canvas 2D 渲染，菜单与文本使用 DOM。
 
+在线试玩：https://maaaaaaaa12138.github.io/magic_tower_50_web/
+
 ## 效果预览
 
 | 桌面端主界面 | 390px 移动端 |
