@@ -1,0 +1,16 @@
+{
+  "name": "muota50-original-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Native H5 Magic Tower 50F with original images, text, audio, classic data, local saves, and no build step.",
+  "scripts": {
+    "serve": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "test:replay": "node tests/replay-classic.mjs --compare",
+    "test:e2e": "node tests/browser-e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

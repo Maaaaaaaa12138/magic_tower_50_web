@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:4173/",
+  "checkedAt": "2026-12-18T17:21:37.318Z",
+  "checks": [
+    {
+      "name": "标题页与 155 张原版像素资源载入",
+      "ok": true,
+      "details": "155 sprites"
+    },
+    {
+      "name": "点击开始后背景音乐解锁并播放",
+      "ok": true,
+      "details": "currentTime=0.57s"
+    },
+    {
+      "name": "键盘移动、HUD 同步与自动存档",
+      "ok": true,
+      "details": "ArrowUp -> index 104"
+    },
+    {
+      "name": "相邻目标点击交互、原版音效与拾取提示",
+      "ok": true,
+      "details": "yellow key +1"
+    },
+    {
+      "name": "点击空地按最短路径自动寻路",
+      "ok": true,
+      "details": "3 steps"
+    },
+    {
+      "name": "手动存档保存与读取恢复完整状态",
+      "ok": true,
+      "details": "index 116"
+    },
+    {
+      "name": "刷新页面后自动续玩",
+      "ok": true,
+      "details": "index 116"
+    },
+    {
+      "name": "怪物手册与道具袋显示原版图片、名称和说明",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "设置修改即时生效并写入本地存储",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "祭坛选择面板、金币不足反馈与离开流程",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "素材来源页展示固定提交与许可出处",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "原版事件文本分页与事件音效",
+      "ok": true,
+      "details": "5 页对白"
+    },
+    {
+      "name": "通关结算面板",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "主自动档损坏时保留提示并从有效备份恢复",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "localStorage 被禁用时提示清晰且游戏仍可继续",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "1660 步通关状态可在浏览器存档并恢复至 50F",
+      "ok": true,
+      "details": "HP 21023 / ATK 418 / DEF 517"
+    },
+    {
+      "name": "390px 手机视口无横向溢出、触控方向键可操作",
+      "ok": true,
+      "details": "board 356px"
+    }
+  ]
+}

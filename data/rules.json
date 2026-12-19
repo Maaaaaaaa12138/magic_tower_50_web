@@ -1,0 +1,253 @@
+{
+  "combat": {
+    "defeat_requires_hp_strictly_greater_than_total_damage": true,
+    "hero_attacks_first_unless_first_strike": true,
+    "minimum_damage": 0
+  },
+  "conditional_wall_reveals": {
+    "41": {
+      "20": {
+        "approach_index": 19,
+        "requires_visited_floor": 42,
+        "reveals_layer": "monster",
+        "source_event": "MT41.js events[10,2]"
+      }
+    }
+  },
+  "door_group_completion_rewards": {
+    "14": [
+      {
+        "doors": [
+          22
+        ],
+        "monsters": [
+          0,
+          2,
+          12
+        ],
+        "rewards": [
+          {
+            "id": 3,
+            "index": 22,
+            "layer": "prop"
+          }
+        ]
+      }
+    ]
+  },
+  "event_first_strike": {
+    "17": {
+      "floor": 40,
+      "monster_ids": [
+        117,
+        118,
+        121,
+        123,
+        124
+      ]
+    }
+  },
+  "floor_range": [
+    0,
+    50
+  ],
+  "initial_hero": {
+    "attack": 100,
+    "defence": 100,
+    "gold": 0,
+    "hp": 1000
+  },
+  "initial_position": {
+    "direction": 2,
+    "floor": 1,
+    "x": 5,
+    "y": 10
+  },
+  "item_rules": {
+    "bomb": {
+      "consumed_without_target": true,
+      "gold_uses_lucky_coin_multiplier": false,
+      "grants_base_gold": true,
+      "max_exclusive_enemy_hp": 500,
+      "triggers_after_battle_events": true
+    },
+    "holy_water": {
+      "formula": "round(0.74 * (attack + defence)) * 10"
+    },
+    "special_attack_items": {
+      "28": [
+        111,
+        112,
+        115
+      ],
+      "29": [
+        122
+      ],
+      "multiplier": 2
+    }
+  },
+  "passable_secret_walls": {
+    "floor_indices_are_zero_based": true,
+    "floors": {
+      "12": [
+        1,
+        9,
+        10
+      ],
+      "14": [
+        93
+      ],
+      "16": [
+        78,
+        119,
+        120
+      ],
+      "18": [
+        27
+      ],
+      "19": [
+        27,
+        38
+      ],
+      "35": [
+        11,
+        12,
+        13,
+        14,
+        22,
+        33,
+        35,
+        44,
+        46,
+        55,
+        57,
+        66,
+        68,
+        77,
+        79,
+        88,
+        90,
+        99,
+        101,
+        110,
+        111,
+        112
+      ],
+      "5": [
+        118
+      ],
+      "9": [
+        53
+      ]
+    },
+    "h5_tile_ids": [
+      2,
+      3
+    ],
+    "reveal_after_open": {
+      "19": {
+        "27": {
+          "id": 28,
+          "layer": "prop"
+        }
+      }
+    },
+    "verification_url": "https://h5mota.com/games/51/project/maps.js"
+  },
+  "pickup_ratio_formula": "clamp(ceil(floor / 10), 1, 5)",
+  "scaled_pickups": {
+    "4": {
+      "attribute": "hp",
+      "base": 50
+    },
+    "5": {
+      "attribute": "hp",
+      "base": 200
+    },
+    "6": {
+      "attribute": "attack",
+      "base": 1
+    },
+    "7": {
+      "attribute": "defence",
+      "base": 1
+    }
+  },
+  "schema_version": 1,
+  "scripted_monster_aftermath": {
+    "41": {
+      "20": {
+        "add": {
+          "prop": [
+            [
+              49,
+              31
+            ]
+          ],
+          "wall": [
+            [
+              6,
+              1
+            ],
+            [
+              59,
+              1
+            ],
+            [
+              60,
+              1
+            ],
+            [
+              61,
+              1
+            ]
+          ]
+        },
+        "remove": {
+          "door": [
+            59,
+            60,
+            61,
+            70,
+            72
+          ],
+          "wall": [
+            70,
+            72
+          ]
+        },
+        "source_event": "MT41.js afterBattle[10,2]"
+      }
+    }
+  },
+  "shop": {
+    "attribute_ratio": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "base_attack": 2,
+    "base_defence": 4,
+    "cost_formula": "20 + 10 * purchases * (purchases + 1)",
+    "cost_sequence_prefix": [
+      20,
+      40,
+      80,
+      140,
+      220
+    ],
+    "hp_formula": "100 * (purchases + 1)",
+    "zone_floors": [
+      4,
+      12,
+      32,
+      46
+    ]
+  },
+  "special_damage": {
+    "divine_shield_blocks_map_magic": true,
+    "magic_guard_sandwich_remaining_hp_ratio": 0.5,
+    "wizard_adjacent_fixed_damage": true
+  }
+}

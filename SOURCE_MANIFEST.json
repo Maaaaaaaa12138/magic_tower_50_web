@@ -1,0 +1,2808 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "remaster": {
+      "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+      "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+      "license": "MIT"
+    },
+    "upstream": {
+      "repository": "https://github.com/tacthgin/MagicTower",
+      "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+      "license": "MIT"
+    },
+    "mota_js": {
+      "repository": "https://github.com/ckcz123/mota-js",
+      "commit": "3efb548e407ad2b8007b498cb98401e2012a0b55",
+      "license": "BSD-3-Clause"
+    }
+  },
+  "files": [
+    {
+      "path": "assets/audio/attack.mp3",
+      "bytes": 730,
+      "sha256": "1fdb52555a2b29e2c2c50a191ea08a8cbc2f3b8675c159b859394ed9821d1e3a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/attack.mp3"
+      }
+    },
+    {
+      "path": "assets/audio/beAttacked.mp3",
+      "bytes": 1458,
+      "sha256": "4c868d358c1bb8e22db7dc982c9937aad6cc701a6f77890cd6ede75ce88c4c59",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/beAttacked.mp3"
+      }
+    },
+    {
+      "path": "assets/audio/door.mp3",
+      "bytes": 1042,
+      "sha256": "913ee921273ead012611f4c3954feb96e5998b068a328775736222d0c350f9f1",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/door.mp3"
+      }
+    },
+    {
+      "path": "assets/audio/eat.mp3",
+      "bytes": 938,
+      "sha256": "c02dec9fd2fd4205a5aa32e67b684b5709e8e6dbcc1a3cd18e2160d6cf3da346",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/eat.mp3"
+      }
+    },
+    {
+      "path": "assets/audio/level3Event.mp3",
+      "bytes": 12378,
+      "sha256": "054fbedc54cd82c4d91cd2a6c4a06b7b2f94341aac226a138e9b8a4f1ac846dd",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/level3Event.mp3"
+      }
+    },
+    {
+      "path": "assets/audio/skeleton.mp3",
+      "bytes": 3226,
+      "sha256": "aae5dbd50bf7ccd24e7c7b4dc98b979ae8363fc34170cfc8f0f5f2e11fdd81ee",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/skeleton.mp3"
+      }
+    },
+    {
+      "path": "assets/audio/vampire.mp3",
+      "bytes": 18930,
+      "sha256": "d234f9f301acc3253cdddbc0f146e557678e7b5a1d7a8c011ab56294f41db25f",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/audio/vampire.mp3"
+      }
+    },
+    {
+      "path": "assets/bgm/classic-bgm.mp3",
+      "bytes": 288652,
+      "sha256": "1315f70a57ac9ddb37bb46cc594e969f23713f0ce652b11c9a9e67d1da36f837",
+      "source": {
+        "repository": "https://github.com/ckcz123/mota-js",
+        "commit": "3efb548e407ad2b8007b498cb98401e2012a0b55",
+        "license": "BSD-3-Clause",
+        "original_path": "project/bgms/bgm.mp3"
+      }
+    },
+    {
+      "path": "assets/classic/100_0.png",
+      "bytes": 359,
+      "sha256": "6bde84315d04c1fc9e77e25ecf03c3a19cdf4f229a203c6b5f494173f7d4c0a4",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/100_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/100_1.png",
+      "bytes": 349,
+      "sha256": "8ce15aab1d1934f57de7ea210807a7176363a6baaafdeeb62c1abe202a9dd052",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/100_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/101_0.png",
+      "bytes": 407,
+      "sha256": "d8c636d35a50c195e7b96e7abbcfd64b5be4b7f9db9c6346f4f7391b0ffc1254",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/101_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/101_1.png",
+      "bytes": 393,
+      "sha256": "728077fd8e976453e60ab4ff45b1eb19a9bc6440be87179461920f87f05937f0",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/101_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/102_0.png",
+      "bytes": 361,
+      "sha256": "2f46c61efaef1482be9b3829a63fc5b31aff37a065e0e3707e9cf8437eccf93e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/102_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/102_1.png",
+      "bytes": 377,
+      "sha256": "6f7b53f2cfd722d4005379b123f8e0b88ffce1e5b43581bacf52e501a6143765",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/102_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/103_0.png",
+      "bytes": 571,
+      "sha256": "0d8f2782e182f4abbd2799aceba103192f5ebeb49d55395e1f99905f4f5768e6",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/103_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/103_1.png",
+      "bytes": 562,
+      "sha256": "bf8ce7f980d5fa42e7b728e9da3080415a3d15c09583dfaa1ab70e3c0d048770",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/103_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/104_0.png",
+      "bytes": 589,
+      "sha256": "df881d6e8692b20ccef64f9e510a0dba350b9f9bffb6dfcab12e536c3d91bea5",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/104_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/104_1.png",
+      "bytes": 541,
+      "sha256": "1937bf2d27d153056f55503ac49933efb787a77dd1fd8ac743796859e747441e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/104_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/105_0.png",
+      "bytes": 701,
+      "sha256": "c3dfe02108b97587c8a0ff7200f6a28e869a123d4a7027a07cd20f360f0546cb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/105_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/105_1.png",
+      "bytes": 724,
+      "sha256": "d57f8a1e0ff338fcc4978877475fa6fb52b33501054d481ac89b08b99c7455fb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/105_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/106_0.png",
+      "bytes": 613,
+      "sha256": "312fd9878bfa737349c24579d68d7cc9354a92629786840e24513c61bbae962e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/106_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/106_1.png",
+      "bytes": 604,
+      "sha256": "f55b085c956d513e9dce4e75decfa99ebc9b9cdf536cde3d31404c510ab1c87a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/106_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/107_0.png",
+      "bytes": 720,
+      "sha256": "b98da16f24dc2ae4eb1cfbe0a6f601fbf071a5796147107568748ce72d8b952d",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/107_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/107_1.png",
+      "bytes": 727,
+      "sha256": "3891d93efe1ee95fd937a98dc08f45a1ce13820a721ba7a3b8878ba909452603",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/107_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/108_0.png",
+      "bytes": 387,
+      "sha256": "6a7c226539fd3482e16b8f20ddcd5edc8a7b03fecc3e9a8ee331a67ec48ec224",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/108_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/108_1.png",
+      "bytes": 370,
+      "sha256": "cab89d6376dbb32cac3aa2e136708f17b394c81b91b608f7a9d05e5484ab94b5",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/108_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/109_0.png",
+      "bytes": 486,
+      "sha256": "1b6065e063c24d3edab453774c68f2d1e0b3712eff67800354c060d18bdba131",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/109_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/109_1.png",
+      "bytes": 460,
+      "sha256": "2776f3682ae5853b5a4cbcab7c55c7cfe6e2bd55070f4f511ac1cbc63e077331",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/109_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/110_0.png",
+      "bytes": 551,
+      "sha256": "5c531dc94b29e9e56a79303cfc83300907709793a7bcb965d3e20410dd790dcb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/110_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/110_1.png",
+      "bytes": 596,
+      "sha256": "92d81da2cff14f1a2b0c53e388aa8a5a571d1aa43a85a01310d34d6bc9af7bbe",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/110_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/111_0.png",
+      "bytes": 627,
+      "sha256": "224fcb42229da3862311f5c6a2bfcd02bcb5d70b135f231899edcddb8295a10f",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/111_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/111_1.png",
+      "bytes": 616,
+      "sha256": "e7bba2bb5d40a2145c48ac8d2a1dbff99b1f84a5d836d2ea51861afb08c1130f",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/111_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/112_0.png",
+      "bytes": 801,
+      "sha256": "71b50244314d9d4f4b6936f9d8d0e0d3c1a09b31699d9b5a59c7d8068eed834f",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/112_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/112_1.png",
+      "bytes": 839,
+      "sha256": "77bbb9a8064c5077b6fdfbe3bbf00acd77e4b4ac6fb188107e6ee15c45d1241b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/112_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/113_0.png",
+      "bytes": 459,
+      "sha256": "b08a1815e0a473a494226660f06a32f4dcfb091cda07ceb8945269d8746520be",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/113_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/113_1.png",
+      "bytes": 435,
+      "sha256": "b9f9c5d84c61b33d9715b94bc867486cfdf1816ee8cf93e5d7a933b1d20dbb02",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/113_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/114_0.png",
+      "bytes": 2012,
+      "sha256": "cb49edc78cb3993cd394a35b6e6e11cbcdcff8ef4d9e2ac589dae2b076bd0716",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/114_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/114_1.png",
+      "bytes": 1423,
+      "sha256": "6e5ea842cd5b3e34fffd0451c3c967ccfec9eb1b9487d64c686b394761db5fdb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/114_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/115_0.png",
+      "bytes": 511,
+      "sha256": "0e9f7dd5146b129e163a74086e2260630cff086b37d8c53377d9ec66214e36c9",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/115_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/115_1.png",
+      "bytes": 531,
+      "sha256": "b3ea54cb7b69afa48c3a297503703b4ba08fa793933682d38b3aaabfd8822488",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/115_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/116_0.png",
+      "bytes": 801,
+      "sha256": "96239468f94ee236bbea05995b4d1717589da1624c428168b1b948197dd9c6c9",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/116_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/116_1.png",
+      "bytes": 780,
+      "sha256": "9c1acab66b5432f5009f15adfbae8bb6c59ed4dfc78d4c0302f88ae427498c03",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/116_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/117_0.png",
+      "bytes": 629,
+      "sha256": "3f95504d9ed4faf87131b567b79956027dafcdcb2df3ccf81c2bd39df56cb887",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/117_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/117_1.png",
+      "bytes": 651,
+      "sha256": "4a308746494041dba5b4faa9b9565119b09ce7d6990227751bee88884783cd77",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/117_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/118_0.png",
+      "bytes": 571,
+      "sha256": "db9115bb3b24004db17b05f0bc2b2ea6d70ce9842db84a5b2ed280fdcc391ac1",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/118_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/118_1.png",
+      "bytes": 565,
+      "sha256": "227d454697d057df4bc4321c6343580e9991bd2ad31b26ce67ac83a04443fdac",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/118_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/119_0.png",
+      "bytes": 545,
+      "sha256": "b75c03327a8069bfca3bcd98f989c79fbf60e1c59c6b98bb0a32395166a6cec3",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/119_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/119_1.png",
+      "bytes": 525,
+      "sha256": "51f84709c968b5786aeaabae67f2009fd59283c5f4fa7895a77067deabca9700",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/119_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/120_0.png",
+      "bytes": 630,
+      "sha256": "1c6569857baf8dbbe7d4a0ec1bdaab99d429b423adc5a82b93e0b862c97611bb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/120_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/120_1.png",
+      "bytes": 615,
+      "sha256": "34f8de532b8c751541e087fe4dba247b1dc8a42c298f89696d6aed11cf2f136e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/120_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/121_0.png",
+      "bytes": 798,
+      "sha256": "6a0dda463a8997d43292ff1c11b5e1e3c8a1554afd3206a13a9da45495e8c757",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/121_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/121_1.png",
+      "bytes": 806,
+      "sha256": "a977b23473dfac16663b375d41666d7e340b6e1a615f15df0fc0fbdb41cc7b81",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/121_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/122_0.png",
+      "bytes": 2313,
+      "sha256": "954003225e0338d33addcb50758ca283684f0c5db694afcbd3b8eeb2a786e0a2",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/122_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/122_1.png",
+      "bytes": 1611,
+      "sha256": "e4a259fbd80e0d42d744689c8d4740afc6c1116eb37b55c320302e3b0f4f67e3",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/122_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/123_0.png",
+      "bytes": 477,
+      "sha256": "81979a2070227348bf862f2aa258e1e05d630488782c00791e7c4711a9e869d4",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/123_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/123_1.png",
+      "bytes": 474,
+      "sha256": "3b648b152cd43f34219e0cc101fb166110d6a8454589aaedb8feb742c6b9ba3a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/123_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/124_0.png",
+      "bytes": 1069,
+      "sha256": "142e5b8f743e89e02a056f55f8381f38a43e406e8eeb42ff55711cc1ba312e70",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/124_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/124_1.png",
+      "bytes": 1068,
+      "sha256": "81016f08eff6a88028e9d4c6feef4b4511b556d13260b7a9f77ee286e0056eab",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/124_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/125_0.png",
+      "bytes": 516,
+      "sha256": "f891d18430d5bbf4196365fec0f34d5e642b31c194972df78f934336dfc596fb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/125_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/125_1.png",
+      "bytes": 528,
+      "sha256": "3c5b46474fea9fa25d7241e3a4ae25e9b7121563d079e8ec6b21ca15341e0e5c",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/125_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/126_0.png",
+      "bytes": 607,
+      "sha256": "81393d3d76f4cb8bc49977423d79210a61c4c58ae284593c1cbe82c86a517665",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/126_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/126_1.png",
+      "bytes": 608,
+      "sha256": "9f96aa9dd713b3f7796fc152aa55731f4032ba1a1ffc5442e1ccb83573e188c7",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/126_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/127_0.png",
+      "bytes": 431,
+      "sha256": "79b046a67023aa65500eb3659333ffb8e3d568ea7de4a6bc0ec981800cbf4939",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/127_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/127_1.png",
+      "bytes": 412,
+      "sha256": "f4ac7f0a105d94bef0d31b77d4e0cc4f3395c05c43098c6e1f9013012100cbd5",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/127_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/128_0.png",
+      "bytes": 517,
+      "sha256": "d667b604ad4c8979ee0bd78a075538f35e1bc2f242a47446319d42a72fe05150",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/128_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/128_1.png",
+      "bytes": 510,
+      "sha256": "3679195dbf526eac3950d59eef9d1ac79ba23ae52bbd5a7e70c8eef25d631888",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/128_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/129_0.png",
+      "bytes": 673,
+      "sha256": "24d872a9cd34b0f33765c1c3e84508c0aa781ee55069e8b1d1b86b3f5e7f5172",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/129_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/129_1.png",
+      "bytes": 678,
+      "sha256": "a881ce6c962fbe5f2311868f420a30bf3dc043a744a1bb0ad332b8843e5d1c99",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/129_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/130_0.png",
+      "bytes": 593,
+      "sha256": "3e3322d2d29cdfcff531494670dfdc81c9026f94fc5b5892e51b2adfad39fc04",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/130_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/130_1.png",
+      "bytes": 589,
+      "sha256": "d4f7b8131809e6d47510ec31f4f288d7c0506fada40154de3578dab43006869a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/130_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/131_0.png",
+      "bytes": 667,
+      "sha256": "d32d19a97dbd40c4e1206c7a052c9afc1814fda0b4fb1e15aeada7fec0bcd839",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/131_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/131_1.png",
+      "bytes": 661,
+      "sha256": "93a9ae9ef7772ccdb488898d0dca893380698e1c8e9a62473bf3984f83eaef31",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/131_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/132_0.png",
+      "bytes": 656,
+      "sha256": "3e90a0c1a395e6e5b95e70e165780a4afe41162e50a547ce8765cfcad4ac9fdf",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/132_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/132_1.png",
+      "bytes": 653,
+      "sha256": "24a98e997895cc307f7e55d6e39fd9776337716674389d40fd567bfd4300fc3c",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/132_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1001_0.png",
+      "bytes": 977,
+      "sha256": "b5d48b0a1b59b0f0910a1bd1f56fc61999d5b673de35e4109eda5b71ca584602",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1001_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1001_1.png",
+      "bytes": 868,
+      "sha256": "251df81985d21ccdbb0d108f6c99f9d0e8b2e2dbdda8e37c9fc390ea6303836f",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1001_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1001_2.png",
+      "bytes": 715,
+      "sha256": "a9c35f05ca59ba02cd6ba2950f3a7bb2beeb7894db3811b4b4d7d0e2d655207c",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1001_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1001_3.png",
+      "bytes": 647,
+      "sha256": "2383a7abcd911336432b3728b2175976572d47c56ee7e7ea16c0832cb22c889d",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1001_3.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1002_0.png",
+      "bytes": 888,
+      "sha256": "c864451be0d687a17d5d3304b73b02d4d5aed86bf5eb497aebf988fc06f7c509",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1002_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1002_1.png",
+      "bytes": 774,
+      "sha256": "54543ba6416bfc36996770c684fd726732fd0660381ce2ceb93edbbe77240bbe",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1002_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1002_2.png",
+      "bytes": 653,
+      "sha256": "eef7f5e19fb2bbad3b4f3dcd2251d4ba7c53cd8e7a1281edfe016cd68f0d1c1a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1002_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1002_3.png",
+      "bytes": 590,
+      "sha256": "2f45ce7dbfacb5298a626e5e82c7bec130cf41c3aa1c4edf4423afcb8be9c461",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1002_3.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1003_0.png",
+      "bytes": 1018,
+      "sha256": "7bfc6c018eeeb86902f18c6a52928fd07f87024656b8dc93ced32197e0ebb8e1",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1003_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1003_1.png",
+      "bytes": 839,
+      "sha256": "6638b49abb21bf5e344137b6f1bdb4eb32e7a9df089588df3381783f25e9cbd3",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1003_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1003_2.png",
+      "bytes": 723,
+      "sha256": "e9d8304ee0194229dc68b239bcbdc2d290a97dd5601e65dc17c2699601d7c57b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1003_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1003_3.png",
+      "bytes": 583,
+      "sha256": "26874d7f75839c6abb627609f2684bd74055e5049e867fe24eb639f6261b7500",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1003_3.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1004_0.png",
+      "bytes": 1040,
+      "sha256": "92b16217916b61bf63eb4f49923c89c4486cf33bd1915f66a374ef28096cb58a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1004_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1004_1.png",
+      "bytes": 958,
+      "sha256": "975f0f1693ddce8d4feef78afa13cebc51480bcdbc82350592ad7bc9fb35707e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1004_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1004_2.png",
+      "bytes": 754,
+      "sha256": "e883f9c997381fa5d3ea541ec1dc42a95186db4d1c530d538c560659714649ac",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1004_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1004_3.png",
+      "bytes": 514,
+      "sha256": "1708a3b54346931c6d3c2dd78e0d451d93e77ab80d53b21d401ee7993ed72570",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1004_3.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1005_0.png",
+      "bytes": 406,
+      "sha256": "5c3e8ef3cf589ee257ea263fca6ccb7e325775147ee349e905a7fc4710d970f3",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1005_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1005_1.png",
+      "bytes": 319,
+      "sha256": "e2b9cfe6e0e6acc30c8f47ea7e16e2dcc014a4bd41757aa923923b55a0ce1d88",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1005_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1005_2.png",
+      "bytes": 276,
+      "sha256": "16f93f23f0a4294a4d63cbba955634fae3e1024f198493c4a3a8a1324e6b1f60",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1005_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1005_3.png",
+      "bytes": 217,
+      "sha256": "6b3cea781cecd617d96bffb41b199ce9718bd36fab70bd7fba7dabac96a04f8e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1005_3.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1006_0.png",
+      "bytes": 497,
+      "sha256": "d1ce4ac2d097f8dae98107b2037813bb21950074caef13db0e3915347ba6eaa1",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1006_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1006_1.png",
+      "bytes": 410,
+      "sha256": "2373f926e044546ecfdc16de284d0b89323c5e9eb418d04e0715e535fefa8a39",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1006_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1006_2.png",
+      "bytes": 295,
+      "sha256": "99f114bc3f75edd8a2bd75b9c8ffabe177521347db1191a56541cbb17b928bce",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1006_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/door1006_3.png",
+      "bytes": 225,
+      "sha256": "cef06cea513e52af237591fca5db56d70c3cbc9fa5b3504feac3fcfc2a64ccd4",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/door1006_3.png"
+      }
+    },
+    {
+      "path": "assets/classic/fire_0.png",
+      "bytes": 210,
+      "sha256": "f8764a57886fb8f73acf1c562a5d4686bf7f7d5807195261ef46ebe282593ddc",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/fire_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/fire_1.png",
+      "bytes": 213,
+      "sha256": "82afe7a3a5667c2836199096e4e6e311f06b76038d0450bcc423fb6433bee5f4",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/fire_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/floor.png",
+      "bytes": 357,
+      "sha256": "f635039e51f9d71bb6e38e70d296a384f3ea0caec34291732726c5cf5e8ef4a0",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/floor.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc1_0.png",
+      "bytes": 436,
+      "sha256": "34b97a972725afa776598029e50673fa7aa2a64ba31b0e33a4e6fe6b14790066",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc1_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc1_1.png",
+      "bytes": 447,
+      "sha256": "6ee5542a62c70e9e518b86ed2742909cd8bb8087a3abc1558c67e0265ed4bcbc",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc1_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc2_0.png",
+      "bytes": 395,
+      "sha256": "1af66a7c4077b7486e7e390b0eac7ac95438f227bbaf4093ef67e93b382bd05b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc2_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc2_1.png",
+      "bytes": 397,
+      "sha256": "a32f130282712510a11737cecb84e8c15abce756a31f1e2affd377352c46da63",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc2_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc3_0.png",
+      "bytes": 386,
+      "sha256": "6de30ccddbcc18ac144761dc7919fcd33cb0ab8567a524f91c3600757c82f784",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc3_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc3_1.png",
+      "bytes": 433,
+      "sha256": "98d19329555769154e5b5fb85f03e3e8acf49193ec989e02c2dace29cd797561",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc3_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc4_0.png",
+      "bytes": 294,
+      "sha256": "1d3648e49f41c395ff85473687579c2270ed7c6de90c219a3ce376d7e1aa6630",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc4_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc4_1.png",
+      "bytes": 295,
+      "sha256": "44d4eb0e29918c89ee440c7f6bc672fc38d4296e485855d70a7c04f5f9fe1e19",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc4_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc5_0.png",
+      "bytes": 414,
+      "sha256": "bc9d8cd6e6f4ef9dfdf252a488c333ace2dbf86cfd0f24cffc6a329c9afa1373",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc5_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/npc5_1.png",
+      "bytes": 400,
+      "sha256": "3168275acb363290140ae529611bc03c21dda0a9f3ad9f0bb10957ceabf876e8",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/npc5_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/pb_l.png",
+      "bytes": 307,
+      "sha256": "5da8207cf382715cccdfa1b0a4c3747a479f36fc72173492fc40f1504130b17a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/pb_l.png"
+      }
+    },
+    {
+      "path": "assets/classic/pb_m_0.png",
+      "bytes": 335,
+      "sha256": "1becccdd1afe7c65971a888d3cf61f2f046cb31b1eff9fa0bc62a35a370f6212",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/pb_m_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/pb_m_1.png",
+      "bytes": 350,
+      "sha256": "d8d4f97717f71f6dbf9f09c843901d917a3fceec2d29518c2028d5f2684baf5a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/pb_m_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/pb_r.png",
+      "bytes": 306,
+      "sha256": "094146e7be31a530a2a140874e9c6cca73fd8086001bd1110f9b361d444297d6",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/pb_r.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_down_0.png",
+      "bytes": 480,
+      "sha256": "6359309b4b20cccbd88d0a11512cc73bd45ff40f24a2be606f7d0d562bd6a66b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_down_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_down_1.png",
+      "bytes": 477,
+      "sha256": "b7d7e2aa3eef3ccbf511fd6549977acf3a8f475eb6748ca9d0ff3384e12fd9ef",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_down_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_down_2.png",
+      "bytes": 476,
+      "sha256": "42c3654cefa5db9a41ad86d3f830ed7b7a1a030fb09bef50f7501e05019cb46d",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_down_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_left_0.png",
+      "bytes": 354,
+      "sha256": "d79f2dfefeee765bb4f55cba493537acbebe5a5abed9530c8e8162b6a16837e2",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_left_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_left_1.png",
+      "bytes": 469,
+      "sha256": "e3ff711d8fa88dff01bbadfcbaccaa1793deaea338061f94fefed8b8bef38c82",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_left_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_left_2.png",
+      "bytes": 458,
+      "sha256": "797a23adcbd235cdf84e0e1a2721fa188c4fac7a016ecaadb3845b3a14e3ae9c",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_left_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_right_0.png",
+      "bytes": 347,
+      "sha256": "ca6b2186cd680d9282ed9b6b93311543583f8e517a56aa771a577d73fcaccd84",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_right_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_right_1.png",
+      "bytes": 469,
+      "sha256": "e73d4762b0dfdc42db1c896b2a3c7848c3138cb4be061822c97deb8608e295a1",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_right_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_right_2.png",
+      "bytes": 463,
+      "sha256": "c6adb2a31f12e899f70bc1816d1c7960759126a8fa44ae3743b582376d804ed0",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_right_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_up_0.png",
+      "bytes": 432,
+      "sha256": "1f6e9a4796a52f8f6b556eee1bb33b8fb9d6d5b012e28a6223f7ff335bb9ef0d",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_up_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_up_1.png",
+      "bytes": 429,
+      "sha256": "b8ce0476ba3bfc08333a2c82e2bf4fc64db1a8de4c90a747874b3ddb87f1886b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_up_1.png"
+      }
+    },
+    {
+      "path": "assets/classic/player_up_2.png",
+      "bytes": 431,
+      "sha256": "59aa23aa8694e62c5940f33f9f8e0a03247984bf9730fa54251f34327f24a1ff",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/player_up_2.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop1.png",
+      "bytes": 358,
+      "sha256": "91231a74ce1b8ca2f1d9bdb2ae1a957982f998d6812d5c76804f699ddcf85749",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop1.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop10.png",
+      "bytes": 384,
+      "sha256": "8db6c40270166743ac951b36149b580dd59c418b97d9a8da374afcbd123dbd4a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop10.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop11.png",
+      "bytes": 415,
+      "sha256": "914dc6a5b6d57c7cf393a0cfdf1d3989b100ff950ade5a128d6479e3d619d6e2",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop11.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop12.png",
+      "bytes": 421,
+      "sha256": "c12bab6cd34e9f7849b3759c48d75ef7cd9da9c86ebd9f4e9a7dcc3e4dcfee88",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop12.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop13.png",
+      "bytes": 417,
+      "sha256": "231f634e14b6b4b5cde12c57342bbaa7f7a82ecdd90e03e9bad701d003a94b7d",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop13.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop14.png",
+      "bytes": 503,
+      "sha256": "732b0a87d0f5f8095b5f12c15c400824c7a96a791a342e3feb9094d25497d346",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop14.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop15.png",
+      "bytes": 435,
+      "sha256": "ee579e4cec71c13f562e64cd3b45c76eb8d7d245bc2882bb86979b14a79b0d80",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop15.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop16.png",
+      "bytes": 498,
+      "sha256": "a99e5468b621b4967351e6260d65fa63d01708424de660410315505647b833d4",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop16.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop17.png",
+      "bytes": 473,
+      "sha256": "6326865d3579a9fd5dcc57ce644fc5a714a25fa7a6a328eaf47c9eefdbb98c52",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop17.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop18.png",
+      "bytes": 730,
+      "sha256": "96b81d9871818cb8f7bc215749a92e9eafb2b6db082d76f9160661c489cf4dfb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop18.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop19.png",
+      "bytes": 2654,
+      "sha256": "cf14a237234b08bdeeacc927a4df90c97f82c9f1f3a30562d9509ff51ba10deb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop19.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop2.png",
+      "bytes": 363,
+      "sha256": "67533e5c06e120cce55faf0c4484152b737fb746e5178b41997239508961bb9a",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop2.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop20.png",
+      "bytes": 464,
+      "sha256": "8fbe04517286c345ff7699cdaaa65f3b090187495a329e01bb7e45cef21ea59b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop20.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop21.png",
+      "bytes": 413,
+      "sha256": "766ec4a74378cbd999a34dc64314af597f4a5f243d4401a601a1eafd529af573",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop21.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop22.png",
+      "bytes": 950,
+      "sha256": "4d785474627b2a169d959dff9dd779f98416c11ac386acb5180cb0449513bfdd",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop22.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop23.png",
+      "bytes": 368,
+      "sha256": "319d6b8f735eb182125e9458a5cf00556b69b41742ba63f0ddb7b9d023f662b3",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop23.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop24.png",
+      "bytes": 721,
+      "sha256": "523823b73c7cf4aa1b698a9666e5c3a39f349df77410d8c3ef704bd148edb890",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop24.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop25.png",
+      "bytes": 450,
+      "sha256": "e2b99213e35383aecaff16689b5dca64edf8028166a86db04550da69d302844b",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop25.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop26.png",
+      "bytes": 329,
+      "sha256": "fff8c6096a881a4266950122a4414e9a889c579ec76146d27d4eca452f8dd179",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop26.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop27.png",
+      "bytes": 439,
+      "sha256": "af595b64d75894982c33facd39ffec591f21597c1cff4502d63b4cecde9d9f72",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop27.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop28.png",
+      "bytes": 396,
+      "sha256": "f76353d8b46aec549cb3576b90351210b888c1b7895e2b6f39c6dc76fe2ef650",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop28.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop29.png",
+      "bytes": 424,
+      "sha256": "5ed422daeb0a159da2e48b545888bb34e1cdf7eb3294adb9de376ed7711d72c8",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop29.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop3.png",
+      "bytes": 349,
+      "sha256": "25ea59ecf6c4f7d4d665c7201022fcd69c0a0dd200b8cb38ce48e6cdaf094cca",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop3.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop30.png",
+      "bytes": 276,
+      "sha256": "355f95a45de469cfa1bfefe5b09002b9d49d5380ac8bb92cdbdd581703611867",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop30.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop31.png",
+      "bytes": 279,
+      "sha256": "b0991dbec299a6c32be63e4165405af6f15aecd90e314a63786289df2b133491",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop31.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop32.png",
+      "bytes": 382,
+      "sha256": "890ae975726a1197798d8a35c01109b520f42add807de94ec5fa8198f0be7010",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop32.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop4.png",
+      "bytes": 406,
+      "sha256": "7a2f1196ddd9bc045c506da12addf9b4a7f87e9fcf8e36568d369c8e783e7f1e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop4.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop5.png",
+      "bytes": 402,
+      "sha256": "e3c18320c07ba8a09631444722ae4827173895677943307e78f764c571afc78c",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop5.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop6.png",
+      "bytes": 367,
+      "sha256": "9f2fd3a31ad5e58eb5fe15dc4179aebf3ee55cd08261f57af37089fda9562089",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop6.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop7.png",
+      "bytes": 345,
+      "sha256": "6dddb1ecddefaec9cef840b90066cd253e97907d641a2c851cce56f15f232557",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop7.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop8.png",
+      "bytes": 355,
+      "sha256": "eeae4d72763a4c899e5327434e5f263d4b69b236c9b7f25d3caff1d28b447cf8",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop8.png"
+      }
+    },
+    {
+      "path": "assets/classic/prop9.png",
+      "bytes": 404,
+      "sha256": "61f935f6b2129ad1d9e3a9aa626da6b7a48ee0bdb5e63b07bffbb27296ddbb99",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/prop9.png"
+      }
+    },
+    {
+      "path": "assets/classic/stair_down.png",
+      "bytes": 201,
+      "sha256": "925270f72b31c918a93f967c79af3b1905204f0cfbbcf6e8d81d51971255c7f8",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/stair_down.png"
+      }
+    },
+    {
+      "path": "assets/classic/stair_up.png",
+      "bytes": 228,
+      "sha256": "310eda2e38b8455ea25508849786b80ddbf77c2896c45ff6841cdceb9ad235ec",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/stair_up.png"
+      }
+    },
+    {
+      "path": "assets/classic/star_0.png",
+      "bytes": 167,
+      "sha256": "b6a3f3c4bd5be0f2b60cd7ef68a1e2137de688701d8186a8df423868e598753e",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/star_0.png"
+      }
+    },
+    {
+      "path": "assets/classic/star_1.png",
+      "bytes": 154,
+      "sha256": "b784cb83490b76f984d6f553beb7099a3a05a1bb43886c0cd79537b7e78c0110",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "assets/classic/star_1.png"
+      }
+    },
+    {
+      "path": "data/classic_clear_route.json",
+      "bytes": 1753678,
+      "sha256": "0be8c6d946632af8c9d531f5a6f09cbd8e90d1077d6a3f17d442e7f169f727c4",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "original_path": "data/classic_clear_route.json"
+      }
+    },
+    {
+      "path": "data/door.json",
+      "bytes": 513,
+      "sha256": "9d2a5c8ba2adf801e70d8cd1a2a8e713125c72961c0971cd772eb567d7709e68",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/door.json"
+      }
+    },
+    {
+      "path": "data/event.json",
+      "bytes": 32206,
+      "sha256": "ce4084cfdb18a3aea1b26aecc4d952abca2abec72bac78f7b19d298286579390",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/event.json"
+      }
+    },
+    {
+      "path": "data/floors.json",
+      "bytes": 2064450,
+      "sha256": "d69098ccd73a1b4f911b21f89d0527b433e6f1c5a8c04f2d8fe0d4106ff28910",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/floors.json"
+      }
+    },
+    {
+      "path": "data/global.json",
+      "bytes": 806,
+      "sha256": "708eb5a59e79050e3efa44ebeea87f6442b4d75571e774615186fe54e9315898",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/global.json"
+      }
+    },
+    {
+      "path": "data/monster.json",
+      "bytes": 9775,
+      "sha256": "eb282206d6bcedf00c5f2adcc2a35a376146bf0dac2231e04acda3d0c4c3b44d",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/monster.json"
+      }
+    },
+    {
+      "path": "data/npc.json",
+      "bytes": 15375,
+      "sha256": "78aa340ed80b9868d073b672367727902019ba52a5e6aa93c18741360d2d93e1",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/npc.json"
+      }
+    },
+    {
+      "path": "data/prop.json",
+      "bytes": 6484,
+      "sha256": "1025583cad5350adfc8ae72d3f05f9ed0394ce229430f043132dd7ec4e8fb1bb",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/prop.json"
+      }
+    },
+    {
+      "path": "data/reference_route_audit.json",
+      "bytes": 6802588,
+      "sha256": "6353ea4a7951c14f6e54f1d920feefc6627afb5a3cb5cb538649d796568f0667",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "original_path": "data/reports/final_route_audit.json"
+      }
+    },
+    {
+      "path": "data/rules.json",
+      "bytes": 4155,
+      "sha256": "b98248e8f2e324f6a41e480f368ed128d58027ab7382fa36143286e0d1646de5",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "upstream": {
+          "repository": "https://github.com/tacthgin/MagicTower",
+          "commit": "651515bdbd01d6a6c394bb95dcab8d6ca893fd48",
+          "license": "MIT"
+        },
+        "original_path": "data/rules.json"
+      }
+    },
+    {
+      "path": "licenses/magic-tower-50-remaster-LICENSE.txt",
+      "bytes": 1093,
+      "sha256": "1c9ac14d07d2d7f0b6ad24a0894a065cbdabd5c3349a0ef4862336254342c3b6",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "original_path": "magic-tower-50-remaster-LICENSE.txt"
+      }
+    },
+    {
+      "path": "licenses/magic-tower-50-remaster-THIRD-PARTY.md",
+      "bytes": 1678,
+      "sha256": "fd3bbddcd6183cc09fd721785ce69ee14e25feca19ccd622adb72d9b27aa36d2",
+      "source": {
+        "repository": "https://github.com/yunny0/magic-tower-50-remaster",
+        "commit": "4a1ccc5afa40e494b6d361a363b4e85e714d04fa",
+        "license": "MIT",
+        "original_path": "magic-tower-50-remaster-THIRD-PARTY.md"
+      }
+    },
+    {
+      "path": "licenses/mota-js-LICENSE.md",
+      "bytes": 1507,
+      "sha256": "70440d45a4b311814f59845d60ac747e4f0a90202f9ea1e4b43330b3b057d49f",
+      "source": {
+        "repository": "https://github.com/ckcz123/mota-js",
+        "commit": "3efb548e407ad2b8007b498cb98401e2012a0b55",
+        "license": "BSD-3-Clause",
+        "original_path": "LICENSE.md"
+      }
+    }
+  ]
+}

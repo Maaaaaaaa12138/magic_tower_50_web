@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="使用原版图片、文本、音乐与完整 0F–50F 数据制作的原生 H5 魔塔 50 层。">
+  <title>魔塔 50 层 · 经典原版素材版</title>
+  <link rel="icon" href="./assets/classic/player_down_1.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="start-screen" class="start-screen">
+    <section class="start-panel" aria-labelledby="start-title">
+      <div class="start-kicker">CLASSIC 50F · ORIGINAL ASSETS</div>
+      <h1 id="start-title">魔塔 <span>50</span> 层</h1>
+      <p class="start-subtitle">原版地图 · 原版对白 · 原版像素 · 原版旋律</p>
+      <div class="start-showcase" aria-hidden="true">
+        <img src="./assets/classic/player_down_1.png" alt="">
+        <img src="./assets/classic/100_0.png" alt="">
+        <img src="./assets/classic/104_0.png" alt="">
+        <img src="./assets/classic/107_0.png" alt="">
+        <img src="./assets/classic/115_0.png" alt="">
+        <img src="./assets/classic/132_0.png" alt="">
+      </div>
+      <div class="start-actions">
+        <button id="btn-continue" class="btn btn-primary btn-wide" type="button" hidden disabled>继续上次进度</button>
+        <p id="continue-meta" class="continue-meta">正在载入原版数据与资源…</p>
+        <button id="btn-new-game" class="btn btn-wide" type="button" disabled>开始新游戏</button>
+        <button id="btn-title-save" class="btn btn-ghost" type="button" disabled>读取存档</button>
+      </div>
+      <p id="title-warning" class="title-warning" hidden>检测到损坏的自动存档，可进入“读取存档”尝试恢复备份。</p>
+      <p class="start-footnote">完整 0F–50F · 进度仅保存在当前浏览器本地</p>
+    </section>
+  </div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-mark" src="./assets/classic/player_down_1.png" alt="">
+        <div>
+          <div class="brand-title">魔塔 50 层</div>
+          <div class="brand-subtitle">经典原版素材复刻</div>
+        </div>
+      </div>
+      <div class="floor-badge" aria-live="polite">
+        <span id="floor-value">1F</span>
+        <span id="floor-sub">主塔</span>
+      </div>
+      <div class="topbar-spacer"></div>
+      <span id="autosave-indicator" class="autosave-indicator" data-state="idle" title="等待自动保存">●</span>
+      <nav class="toolbar" aria-label="游戏功能">
+        <button class="tool-btn" type="button" data-toolbar="book" aria-label="打开怪物手册"><span aria-hidden="true">册</span><em>怪物手册</em></button>
+        <button class="tool-btn" type="button" data-toolbar="items" aria-label="打开道具袋"><span aria-hidden="true">袋</span><em>道具</em></button>
+        <button class="tool-btn" type="button" data-toolbar="save" aria-label="打开存档"><span aria-hidden="true">档</span><em>存档</em></button>
+        <button class="tool-btn" type="button" data-toolbar="settings" aria-label="打开设置"><span aria-hidden="true">设</span><em>设置</em></button>
+        <button class="tool-btn tool-help" type="button" data-toolbar="help" aria-label="操作说明"><span aria-hidden="true">?</span></button>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <aside class="panel status-panel" aria-label="角色状态">
+        <div class="panel-heading">
+          <span>冒险者</span>
+          <span id="magic-immunity" class="magic-badge" hidden>魔法免疫</span>
+        </div>
+        <div class="equipment-row">
+          <div class="equipment-chip">
+            <img id="equipment-sword-icon" class="pixel-sprite equipment-icon" alt="" hidden>
+            <div><small>武器</small><strong id="equipment-sword-name">徒手</strong></div>
+          </div>
+          <div class="equipment-chip">
+            <img id="equipment-shield-icon" class="pixel-sprite equipment-icon" alt="" hidden>
+            <div><small>防具</small><strong id="equipment-shield-name">无防具</strong></div>
+          </div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat stat-hp"><span>生命</span><strong id="stat-hp">1000</strong></div>
+          <div class="stat stat-atk"><span>攻击</span><strong id="stat-attack">100</strong></div>
+          <div class="stat stat-def"><span>防御</span><strong id="stat-defence">100</strong></div>
+          <div class="stat stat-gold"><span>金币</span><strong id="stat-gold">0</strong></div>
+        </div>
+
+        <div class="section-label keys-label">钥匙</div>
+        <div class="keys-row">
+          <div class="key-chip" title="黄色钥匙">
+            <img class="pixel-sprite" src="./assets/classic/prop1.png" alt="黄色钥匙"><span>×</span><strong id="count-yellow-key">0</strong>
+          </div>
+          <div class="key-chip" title="蓝色钥匙">
+            <img class="pixel-sprite" src="./assets/classic/prop2.png" alt="蓝色钥匙"><span>×</span><strong id="count-blue-key">0</strong>
+          </div>
+          <div class="key-chip" title="红色钥匙">
+            <img class="pixel-sprite" src="./assets/classic/prop3.png" alt="红色钥匙"><span>×</span><strong id="count-red-key">0</strong>
+          </div>
+        </div>
+
+        <div class="section-label record-label">冒险记录</div>
+        <dl class="record-list">
+          <div><dt>移动步数</dt><dd id="stat-steps">0</dd></div>
+          <div><dt>击败怪物</dt><dd id="stat-defeated">0</dd></div>
+          <div><dt>祭坛购买</dt><dd id="stat-shops">0</dd></div>
+        </dl>
+      </aside>
+
+      <section class="board-column" aria-label="魔塔棋盘">
+        <div class="board-frame">
+          <canvas id="board-canvas" tabindex="0" aria-label="11 乘 11 魔塔棋盘。使用方向键或 WASD 移动，点击地图自动寻路。"></canvas>
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        </div>
+        <div id="tile-info" class="tile-info">点击空地自动寻路；点击相邻目标进行交互。怪物伤害始终显示在右下角。</div>
+        <div class="controls-row">
+          <div class="dpad" aria-label="方向控制">
+            <button type="button" class="dpad-btn dpad-up" data-move="0" aria-label="向上">▲</button>
+            <button type="button" class="dpad-btn dpad-left" data-move="3" aria-label="向左">◀</button>
+            <span class="dpad-center" aria-hidden="true">◆</span>
+            <button type="button" class="dpad-btn dpad-right" data-move="1" aria-label="向右">▶</button>
+            <button type="button" class="dpad-btn dpad-down" data-move="2" aria-label="向下">▼</button>
+          </div>
+          <div class="control-notes">
+            <span><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> / <kbd>WASD</kbd> 单步移动</span>
+            <span>点按空地自动寻路，障碍前自动停下</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel info-panel" aria-label="楼层信息与消息">
+        <div class="panel-heading"><span>最近消息</span></div>
+        <ul id="message-log" class="message-log">
+          <li class="log-empty">进入魔塔后，行动结果会显示在这里。</li>
+        </ul>
+        <div class="section-label">操作提示</div>
+        <div class="help-mini">
+          <p><kbd>M</kbd> 怪物手册（获得后）</p>
+          <p><kbd>I</kbd> 道具袋</p>
+          <p><kbd>Esc</kbd> 取消寻路与选中</p>
+          <p>怪物右下角数字为预计生命损失，<strong>∞</strong> 表示无法破防。</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="page-footer">
+      <span>0F–50F 完整数据</span>
+      <span>·</span>
+      <span>素材来源与许可见“设置 → 素材来源与许可”</span>
+    </footer>
+  </div>
+
+  <div id="modal-root" class="modal-root" hidden>
+    <section id="modal-card" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <header class="modal-header">
+        <h2 id="modal-title"></h2>
+        <button id="modal-close" class="modal-close" type="button" aria-label="关闭">×</button>
+      </header>
+      <div id="modal-body" class="modal-body"></div>
+      <footer id="modal-actions" class="modal-actions"></footer>
+    </section>
+  </div>
+
+  <div id="sr-status" class="sr-only" aria-live="polite"></div>
+  <noscript><div class="noscript">本游戏需要启用 JavaScript。</div></noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
