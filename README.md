@@ -4,6 +4,16 @@
 
 运行期不依赖框架、构建工具、后端、账号或外网请求。项目代码是原生 HTML / CSS / ES Modules，棋盘由 Canvas 2D 渲染，菜单与文本使用 DOM。
 
+## 效果预览
+
+| 桌面端主界面 | 390px 移动端 |
+| --- | --- |
+| ![桌面端主界面](./verification/desktop.png) | <img src="./verification/mobile.png" width="280" alt="移动端主界面"> |
+
+<p align="center">
+  <img src="./verification/floor50.png" width="760" alt="50 层通关状态">
+</p>
+
 ## 立即运行
 
 需要现代浏览器。ES Modules 必须经 HTTP 访问，不能直接双击 `index.html`。
