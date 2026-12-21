@@ -1,0 +1,57 @@
+{
+  "fadeInterval": 0.5,
+  "hero": {
+    "direction": 2,
+    "heroAttr": [
+      1000,
+      100,
+      100,
+      0
+    ],
+    "position": {
+      "x": 5,
+      "y": 10
+    },
+    "props": {},
+    "shieldId": 17,
+    "swardId": 12
+  },
+  "npcSpeed": 0.5,
+  "shop": {
+    "attack": 2,
+    "beginGold": 20,
+    "defence": 4,
+    "hp": 100,
+    "ratio": 20
+  },
+  "testLoad": {
+    "hero": {
+      "heroAttr": [
+        10000,
+        10000,
+        3000,
+        10000000
+      ],
+      "position": {
+        "x": 4,
+        "y": 9
+      },
+      "props": {
+        "1": 10,
+        "2": 3,
+        "3": 4
+      },
+      "shieldId": 0
+    },
+    "map": {
+      "currentLevel": 3,
+      "maps": {}
+    }
+  },
+  "useTestLoad": false,
+  "weakenAttr": {
+    "attack": 10,
+    "defence": 10,
+    "hp": 400
+  }
+}
