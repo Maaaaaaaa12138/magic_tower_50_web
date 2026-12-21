@@ -423,6 +423,7 @@ kbd {
   color: #c8d2db;
   background: transparent;
   cursor: pointer;
+  text-decoration: none;
   transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
 }
 
@@ -448,6 +449,11 @@ kbd {
   font-style: normal;
   font-size: 12px;
   white-space: nowrap;
+}
+
+.tool-repo span {
+  color: var(--accent);
+  border-color: rgba(110, 219, 198, 0.45);
 }
 
 .tool-help {

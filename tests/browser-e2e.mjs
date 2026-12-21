@@ -98,6 +98,9 @@ try {
       spriteCount: images.length,
       brokenSprites: images.filter((image) => !image.complete || image.naturalWidth === 0).length,
       canvasSize: [document.querySelector('#board-canvas').width, document.querySelector('#board-canvas').height],
+      repoHref: document.querySelector('a.tool-repo')?.href,
+      repoTarget: document.querySelector('a.tool-repo')?.target,
+      repoRel: document.querySelector('a.tool-repo')?.rel,
     };
   });
   assert.equal(boot.title, '魔塔 50 层 · 经典原版素材版');
@@ -105,7 +108,11 @@ try {
   assert.equal(boot.spriteCount, 155);
   assert.equal(boot.brokenSprites, 0);
   assert.deepEqual(boot.canvasSize, [704, 704]);
-  record('标题页与 155 张原版像素资源载入', `${boot.spriteCount} sprites`);
+  assert.equal(boot.repoHref, 'https://github.com/Maaaaaaaa12138/magic_tower_50_web');
+  assert.equal(boot.repoTarget, '_blank');
+  assert.match(boot.repoRel, /noopener/);
+  assert.match(boot.repoRel, /noreferrer/);
+  record('标题页、代码仓库链接与 155 张原版像素资源载入', `${boot.spriteCount} sprites`);
 
   await desktop.click('#btn-new-game');
   await desktop.waitForFunction(() => window.__MUOTA__.app.started === true);
@@ -429,6 +436,7 @@ try {
       bodyWidth: document.body.scrollWidth,
       canvas: { x: canvas.x, right: canvas.right, width: canvas.width, height: canvas.height },
       minButton: Math.min(...dpad.map((rect) => Math.min(rect.width, rect.height))),
+      repoVisible: Boolean(document.querySelector('a.tool-repo')?.offsetParent),
       heroIndex: window.__MUOTA__.core.getHeroIndex(),
     };
   });
@@ -437,6 +445,7 @@ try {
   assert.ok(mobileLayout.canvas.width >= 330);
   assert.ok(mobileLayout.canvas.right <= mobileLayout.innerWidth + 0.5);
   assert.ok(mobileLayout.minButton >= 44);
+  assert.equal(mobileLayout.repoVisible, true);
   assert.equal(mobileLayout.heroIndex, 104);
   await mobile.screenshot({ path: path.join(VERIFY_DIR, 'mobile.png'), fullPage: true });
   mobileWatch.assertClean('移动端流程');
